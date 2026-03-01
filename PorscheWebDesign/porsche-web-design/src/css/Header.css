@@ -1,0 +1,53 @@
+.header{
+    height: 200;
+    width: 100%;
+    background-color: black;
+    display: flex;
+}
+
+.header-logo{
+    margin-top: 1cm;
+    margin-left: 1.5cm;
+}
+
+.header-buton1{
+    margin-right: 0.5cm;
+    width: 5cm;
+    height: 2cm;
+    background-color: orange;
+    color: black;
+    font-weight: bold;
+    border-radius: 5cm;
+}
+
+.header-buton2{
+    margin-right: 0.5cm;
+    width: 5cm;
+    height: 2cm;
+    background-color: orange;
+    font-weight: bold;
+    border-radius: 5cm;
+}
+
+.header-buton3{
+    margin-right: 0.5cm;
+    width: 5cm;
+    height: 2cm;
+    background-color: orange;
+    font-weight: bold;
+    border-radius: 5cm;
+}
+
+.header-buton4{
+    margin-right: 0.5cm;
+    width: 5cm;
+    height: 2cm;
+    background-color: orange;
+    font-weight: bold;
+    border-radius: 5cm;
+}
+
+.header-butons{
+    margin-top: 3cm;
+    margin-left: 30cm;
+}
